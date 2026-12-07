@@ -1,0 +1,28 @@
+# Git folders
+**/.git/
+
+# Node.js dependencies
+**/node_modules/
+
+# React build files
+**/dist/
+**/build/
+
+# .NET build files
+**/bin/
+**/obj/
+
+# Visual Studio files
+**/.vs/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
